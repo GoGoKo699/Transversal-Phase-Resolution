@@ -1,0 +1,26 @@
+[
+  {
+    "authors": "Mark M. Wilde",
+    "title": "From Classical to Quantum Shannon Theory",
+    "url": "https://arxiv.org/abs/1106.1445v8",
+    "sections": "§§5.1–5.2 and 9.1–9.5"
+  },
+  {
+    "authors": "L. Kong and Z.-W. Liu",
+    "title": "Charge-conserving unitaries typically generate optimal covariant quantum error-correcting codes",
+    "url": "https://arxiv.org/abs/2102.11835",
+    "role": "Haar randomness within charge sectors is a common ingredient. Here a single finite pulse permits coherent occupation of multiple congruent charges."
+  },
+  {
+    "authors": "arXiv:2612.16341",
+    "title": "Structure theorem and angle bound for transversal gates of quantum codes",
+    "url": "https://arxiv.org/abs/2612.16341",
+    "role": "Exact distance and total rotation angle constrain transversal gates. This calculation asks for approximate recovery under extensive flagged loss."
+  },
+  {
+    "authors": "M. Ledoux",
+    "title": "The Concentration of Measure Phenomenon",
+    "url": "https://perso.math.univ-toulouse.fr/ledoux/books/",
+    "role": "The spherical concentration inequality controls simultaneous deviations. The sector moment calculation is included in the proof."
+  }
+]

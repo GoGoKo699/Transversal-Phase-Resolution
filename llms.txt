@@ -1,0 +1,14 @@
+# How finely can a transversal rotation resolve a protected qubit?
+
+**A common phase pulse can implement an exact logical Z even as the code corrects a fixed fraction of erasures.** How small can that pulse be? For angle 2π/m the change occurs when m is of order √n.
+
+Read README.md for the physical question and resource costs.
+For the theorem and its assumptions use science/model.md (Phase residues and erased charge).
+For derivations use science/proof.md (Sampling bounds and a code with many charge sectors).
+For the learning sequence use learning/README.md, M01 through M30.
+For attribution use references/RELATED_WORK.md and references/sources.json.
+Run python3 verification/check.py with Python 3.10 or later with NumPy and SciPy.
+
+At α=¼ and c=3 the limiting affinity is approximately 0.961688. The script compares finite mixtures with this integral. It does not sample the much larger code isometries.
+
+Reproduction instructions — verification/README.md
