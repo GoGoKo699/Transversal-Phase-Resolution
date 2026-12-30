@@ -27,4 +27,6 @@ where f is root fidelity. The bound follows by applying the unital decoder adjoi
 
 Conversely suppose the state on reference and erased system is close in trace norm to one with zero off-diagonal blocks and diagonal blocks ρ̃_i/2, both ρ̃_i diagonal in a common basis. Purify this ideal state by retaining the logical label in the decoded qubit and a coherent copy of the erased basis label in an auxiliary register. Its Bell overlap is exactly (1+f(ρ̃₀,ρ̃₁))/2. Uhlmann’s theorem gives an isometry from S to this purifying space, padded if necessary. The trace-norm error δ on reference and E costs at most O(√δ) in Bell overlap. This constructs a pattern-dependent decoder by a polar decomposition and discarding its workspace.
 
+For an accepted branch required to recover a larger register exactly, see [Exact success is the common mass](heralding.md). The two tasks use different functionals of the same distributions.
+
 [Continue to the proof](proof.md) · [Related work](../references/RELATED_WORK.md) · [Overview](../README.md)

@@ -12,3 +12,5 @@ Run python3 verification/check.py with Python 3.10 or later with NumPy and SciPy
 At α=¼ and c=3 the limiting affinity is approximately 0.961688. The script compares finite mixtures with this integral. It does not sample the much larger code isometries.
 
 Reproduction instructions — verification/README.md
+
+For a success flag and an exact channel on one active and K−1 passive qubits use science/heralding.md. The worst-case success tends to the wrapped common mass at finite positive c when n−2t−K diverges to positive infinity. At t=floor(n/4), c=3 the limit is 0.754232726609381. Follow the pinned Transversal Rotation Erasure proof there for the full survivor matrix. The one-qubit deterministic fidelity and this success probability are different scores.
