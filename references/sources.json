@@ -3,7 +3,7 @@
     "authors": "Mark M. Wilde",
     "title": "From Classical to Quantum Shannon Theory",
     "url": "https://arxiv.org/abs/1106.1445v8",
-    "sections": "§§5.1–5.2 and 9.1–9.5"
+    "sections": "§§4.6, 5.1–5.3 and 9.1–9.5"
   },
   {
     "authors": "L. Kong and Z.-W. Liu",
@@ -22,5 +22,17 @@
     "title": "The Concentration of Measure Phenomenon",
     "url": "https://perso.math.univ-toulouse.fr/ledoux/books/",
     "role": "The spherical concentration inequality controls simultaneous deviations. The sector moment calculation is included in the proof."
+  },
+  {
+    "authors": "R. Kukulski, Ł. Pawela and Z. Puchała",
+    "title": "On the probabilistic quantum error correction",
+    "url": "https://arxiv.org/abs/2206.05232",
+    "sections": "Theorem 1"
+  },
+  {
+    "authors": "Ruge Lin",
+    "title": "One pulse, many physical weights",
+    "url": "https://github.com/GoGoKo699/Transversal-Rotation-Erasure/blob/67cd47755329a835de315ae36a151d1fe787e3cc/science/pulse.md",
+    "role": "Full survivor Gram bound with repeated columns and arbitrary passive inputs."
   }
 ]
